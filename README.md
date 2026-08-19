@@ -4,7 +4,9 @@
 
 ## 보는 방법
 
-브라우저에서 `index.html`을 열거나, 로컬에서 서버를 띄웁니다.
+**전시 페이지:** https://geonwoolim519.github.io/arirang-heritage-1/
+
+브라우저에서 `index.html`을 열거나, 로컬에서 서버를 띄울 수도 있습니다.
 
 ```bash
 python -m http.server 5173
